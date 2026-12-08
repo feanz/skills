@@ -31,7 +31,7 @@ npx skills add feanz/skills
 The Theo-derived workflows are bundled here so existing installations keep
 working without fetching remote skill instructions at invocation time. They are pinned copies, not
 live references. See [upstream maintenance](#upstream-maintenance) for the source
-revision and the one intentional customization.
+revision and the intentional local customizations.
 
 To install the complete workflow bundle, including its dependencies:
 
@@ -149,8 +149,8 @@ Once installed, invoke a skill in Claude Code with the slash command:
 ## Upstream maintenance
 
 The upstream bundle is pinned to t3dotgg/tstack revision
-`1085050f3baed1ac724caa4a8166145fb2ac88af`, verified against `main` on
-4 November 2026. It includes `file-pr`, `babysit-pr`, `sol-loop`, `full-send`,
+`1a1d7b076a633d31a33b2f3b984b7f9a9351246d`, verified against `main` on
+8 December 2026. It includes `file-pr`, `babysit-pr`, `sol-loop`, `full-send`,
 `full-stop`, `council`, and the required `leaving-pr-comments` helper, with upstream scripts
 and agent metadata. Existing local `file-pr` and `babysit-pr` UI metadata is retained.
 
@@ -174,11 +174,11 @@ third-party notices together. Keep a copy of the upstream license inside each
 skill so individual installations retain attribution. Check the upstream README
 for new dependencies before publishing.
 
-`full-send` and `full-stop` instructions already match this revision; their
-missing agent metadata is included in this refresh. The other upstream skills
-(`takeover` and `modernize`) have no local equivalents and are not
-imported. `commit`, `commit-push-pr`, `git-clean`, and the Azure reporting skills
-remain unchanged.
+`full-stop` is unchanged from the previous pinned revision; the other six
+imported skills include the upstream updates through this revision. The other
+upstream skills (`takeover`, `modernize`, and `catch-up`) have no local
+equivalents and are not imported. `commit`, `commit-push-pr`, `git-clean`, and
+the Azure reporting skills remain unchanged.
 
 To check and update installed skills with the skills CLI:
 

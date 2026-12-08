@@ -2,9 +2,9 @@
 
 The skills in `file-pr/`, `babysit-pr/`, `sol-loop/`, `full-send/`, `full-stop/`,
 `council/`, and `leaving-pr-comments/` are sourced from
-[t3dotgg/tstack](https://github.com/t3dotgg/tstack/tree/1085050f3baed1ac724caa4a8166145fb2ac88af/skills),
-revision `1085050f3baed1ac724caa4a8166145fb2ac88af`, verified against upstream
-`main` on 4 November 2026. This includes the `babysit-pr/scripts/pr-wait`
+[t3dotgg/tstack](https://github.com/t3dotgg/tstack/tree/1a1d7b076a633d31a33b2f3b984b7f9a9351246d/skills),
+revision `1a1d7b076a633d31a33b2f3b984b7f9a9351246d`, verified against upstream
+`main` on 8 December 2026. This includes the `babysit-pr/scripts/pr-wait`
 executable and upstream `agents/openai.yaml` files where supplied.
 
 All imported files are unchanged from that revision except `sol-loop/SKILL.md`,
