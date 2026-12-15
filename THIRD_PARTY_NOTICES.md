@@ -1,19 +1,23 @@
 # Third-party notices
 
 The skills in `file-pr/`, `babysit-pr/`, `sol-loop/`, `full-send/`, `full-stop/`,
-`council/`, and `leaving-pr-comments/` are sourced from
-[t3dotgg/tstack](https://github.com/t3dotgg/tstack/tree/1a1d7b076a633d31a33b2f3b984b7f9a9351246d/skills),
-revision `1a1d7b076a633d31a33b2f3b984b7f9a9351246d`, verified against upstream
-`main` on 8 December 2026. This includes the `babysit-pr/scripts/pr-wait`
+`council/`, `catch-up/`, and `leaving-pr-comments/` are sourced from
+[t3dotgg/tstack](https://github.com/t3dotgg/tstack/tree/b4260d887cf22bd26617cdf86847138577d46414/skills),
+revision `b4260d887cf22bd26617cdf86847138577d46414`, verified against upstream
+`main` on 15 December 2026. This includes the `babysit-pr/scripts/pr-wait`
 executable and upstream `agents/openai.yaml` files where supplied.
 
-All imported files are unchanged from that revision except `sol-loop/SKILL.md`,
-which retains this repository's preference for high effort and fast mode
-(priority service tier) unless the user specifies otherwise, and reporting
-when either is unavailable, and
-`babysit-pr/SKILL.md`, which adds an Azure DevOps CLI fallback outside T3 Code
-and uses T3 Code's native watcher for both hosts. The
-`babysit-pr/scripts/pr-wait-azure-devops` script is original to this
+All imported files are unchanged from that revision except:
+
+- `sol-loop/SKILL.md`, which retains this repository's preference for high
+  effort and fast mode (priority service tier) unless the user specifies
+  otherwise, and reports when either is unavailable.
+- `babysit-pr/SKILL.md`, which adds an Azure DevOps CLI fallback outside T3
+  Code and uses T3 Code's native watcher for both hosts.
+- `council/SKILL.md`, which keeps the rule to report an unavailable provider or
+  model instead of substituting another.
+
+The `babysit-pr/scripts/pr-wait-azure-devops` script is original to this
 repository, not imported.
 The local `file-pr/agents/openai.yaml` and `babysit-pr/agents/openai.yaml`
 metadata is retained; upstream does not supply those two files.
@@ -22,8 +26,9 @@ metadata is retained; upstream does not supply those two files.
 2026 after being featured in
 [this video](https://www.youtube.com/watch?v=5Bmp9cz1JN8&t=257s).
 These are the published source files, not a transcript of the video.
+`catch-up` was imported on 15 December 2026.
 
-The following upstream license applies to the seven imported skills. A copy is
+The following upstream license applies to the eight imported skills. A copy is
 also included in each skill directory for individual installations:
 
 ```text
