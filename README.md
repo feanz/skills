@@ -12,7 +12,6 @@ A collection of agent skills for git workflows and Azure reporting.
 | `babysit-pr` | Monitor a pull request through review and CI until it is ready |
 | `catch-up` | Get back into an old thread: drop obsolete work or modernize it and summarize where it stands |
 | `commit` | Create a git commit using conventional commits format |
-| `commit-push-pr` | Commit, push, and open a PR in one step |
 | `council` | Review or get feedback from three models across different providers |
 | `file-pr` | File a concise pull request for the current branch |
 | `full-send` | Implement, verify, review, and merge a pull request |
@@ -79,10 +78,6 @@ npx skills add feanz/skills/commit
 ```
 
 ```bash
-npx skills add feanz/skills/commit-push-pr
-```
-
-```bash
 npx skills add feanz/skills/council
 ```
 
@@ -143,7 +138,6 @@ Once installed, invoke a skill in Claude Code with the slash command:
 /azure-prod-performance-report
 /catch-up
 /commit
-/commit-push-pr
 /council
 /file-pr
 /git-clean
@@ -190,7 +184,7 @@ upstream `agents/` metadata. `file-pr` and `leaving-pr-comments` are unchanged.
 Upstream's simplified `full-send` and `full-stop` no longer call `sol-loop` or
 `file-pr`, although upstream's README still lists them; this repository follows
 the skill files. The other upstream skills (`takeover` and `modernize`) have no
-local equivalents and are not imported. `commit`, `commit-push-pr`, `git-clean`, and
+local equivalents and are not imported. `commit`, `git-clean`, and
 the Azure reporting skills remain unchanged.
 
 To check and update installed skills with the skills CLI:
